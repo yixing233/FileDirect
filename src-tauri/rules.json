@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "name": "图片",
+      "dest": "Images",
+      "enabled": true,
+      "extensions": ["png", "jpg", "jpeg", "webp", "gif", "bmp", "svg", "heic", "heif", "avif", "tif", "tiff", "ico", "jxl", "jfif", "jpe", "jif", "jfi", "avifs", "apng", "svgz", "jp2", "j2k", "jpf", "jpx", "jpm", "jxr", "hif", "heics", "heifs", "dib", "cur", "tga", "pcx", "psd", "psb", "xcf", "dds", "exr", "hdr", "ppm", "pgm", "pbm", "pnm", "pam", "wbmp", "icns", "raw", "dng", "crw", "cr2", "cr3", "nef", "nrw", "arw", "srf", "sr2", "rw2", "raf", "orf", "pef", "srw", "x3f", "dcr", "erf", "kdc", "mos", "mrw", "mef", "rwl", "3fr", "fff", "iiq"]
+    },
+    {
+      "name": "文档",
+      "dest": "Documents",
+      "enabled": true,
+      "extensions": ["pdf", "doc", "docx", "txt", "xls", "xlsx", "ppt", "pptx", "md", "markdown", "mdown", "rtf", "odt", "ods", "odp", "odg", "odf", "ott", "ots", "otp", "wps", "wpt", "et", "ett", "dps", "dpt", "dot", "dotx", "dotm", "docm", "xlsm", "xlsb", "xlt", "xltx", "xltm", "csv", "tsv", "dif", "slk", "pptm", "pot", "potx", "potm", "pps", "ppsx", "ppsm", "pages", "numbers", "xps", "oxps", "ofd", "djvu", "djv", "epub", "mobi", "azw", "azw3", "kfx", "fb2", "cbr", "cbz", "chm", "tex", "rst", "org", "opml"]
+    },
+    {
+      "name": "压缩包",
+      "dest": "Archives",
+      "enabled": true,
+      "extensions": ["zip", "rar", "7z", "tar", "gz", "bz2", "xz", "zst", "tgz", "tbz", "tbz2", "txz", "tzst", "tlz", "lz", "lzma", "cab", "gzip", "bzip", "bzip2", "bz", "z", "zipx", "lzh", "lha", "lz4", "lzo", "lzip", "lzop", "br", "zstd", "arj", "ace", "cpio", "xar", "sit", "sitx", "taz", "lzma86", "wim", "swm", "esd", "pea", "alz", "egg"]
+    },
+    {
+      "name": "视频",
+      "dest": "Video",
+      "enabled": true,
+      "extensions": ["mp4", "mov", "mkv", "avi", "webm", "m4v", "wmv", "flv", "f4v", "mpg", "mpeg", "mpe", "mpv", "m1v", "m2v", "mp2v", "mp4v", "m2t", "mts", "m2ts", "m2p", "mxf", "3gp", "3g2", "3gpp", "3gpp2", "rm", "rmvb", "qt", "vob", "asf", "divx", "xvid", "ogv", "dv", "dvr-ms", "wtv", "mpeg4", "h264", "h265", "hevc", "av1", "y4m", "ivf"]
+    },
+    {
+      "name": "音频",
+      "dest": "Audio",
+      "enabled": true,
+      "extensions": ["mp3", "wav", "flac", "m4a", "aac", "ogg", "opus", "wma", "aiff", "aif", "aifc", "alac", "ape", "m4b", "m4r", "m4p", "oga", "wavpack", "wv", "caf", "amr", "awb", "ac3", "eac3", "dts", "dtshd", "truehd", "au", "snd", "ra", "mid", "midi", "kar", "mp2", "mka", "mpa", "mpc", "aacp", "adts", "dsf", "dff", "tak", "tta", "spx", "aax", "aa", "voc", "pcm"]
+    },
+    {
+      "name": "代码",
+      "dest": "Code",
+      "enabled": true,
+      "extensions": ["py", "js", "ts", "java", "c", "h", "cpp", "hpp", "cc", "cxx", "hh", "hxx", "cs", "m", "mm", "swift", "kt", "kts", "scala", "groovy", "go", "rs", "rb", "php", "lua", "dart", "r", "jl", "pl", "pm", "sh", "bash", "zsh", "fish", "ps1", "psm1", "bat", "cmd", "vbs", "ahk", "sql", "html", "htm", "css", "scss", "sass", "less", "jsx", "tsx", "mjs", "cjs", "cts", "vue", "svelte", "astro", "ipynb", "pyw", "pyi", "fs", "fsx", "vb", "pas", "asm", "s", "cu", "cuh", "sol", "ex", "exs", "erl", "hs", "clj", "lisp", "zig", "json", "magpie-backup"]
+    },
+    {
+      "name": "安装包",
+      "dest": "Installers",
+      "enabled": true,
+      "extensions": ["exe", "msi", "msix", "apk", "msp", "msu", "appx", "appxbundle", "msixbundle", "appinstaller", "dmg", "pkg", "mpkg", "deb", "rpm", "appimage", "snap", "flatpak", "flatpakref", "ipa", "xapk", "apks", "aab", "apkm", "eappx", "emsix", "eappxbundle", "emsixbundle"]
+    }
+  ]
+}

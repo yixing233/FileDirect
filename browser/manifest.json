@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "FileDirect · 下载分类",
+  "version": "0.4.0",
+  "description": "按 FileDirect 中的规则直接下载到子文件夹，保留浏览器下载记录的有效路径。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoc8Eub3NezqWq330kBc8OJbaKMgSUSgq8vBdqe8I81p+90G6pLdqor1NqDpF+nij7D+kX/eGoxZIGYH/orjqCMcQPlMnuoFEm5aJbFyI/I66r0e62pEialZpWCJyPMOCk5/0W8fi9xqhA67SX+MxCdfKOGxS98WKSkOU8LrBGpsauQI8bBaKrKLixjKud4XkP+kz8uZN/zNba1nDjr47DTs26OqnFJ++cpNZz3/nAAUioRLSJ54qrAUrY2pAz+FgOel3E3yLVR1mlssSOwODGJgLDD4o00KtY1cYDw4DzpT/jnJsRUOjoYjXbrp4o7zpTaUQ2V1qNdvyl9/p+yZI1QIDAQAB",
+  "permissions": [
+    "downloads",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_title": "FileDirect · 点击检查连接"
+  }
+}

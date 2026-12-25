@@ -1,0 +1,31 @@
+[package]
+name = "filedirect"
+version = "0.4.0"
+edition = "2021"
+description = "FileDirect desktop file organizer"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+auto-launch = "0.6"
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-updater = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+notify = "8"
+tempfile = "3"
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "system-proxy"] }
+tokio = { version = "1", features = ["time", "sync"] }
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.56"
+dirs = "6"
+webview2-com = "0.39"
+windows-sys = { version = "0.61", features = ["Win32_Storage_FileSystem"] }
+
+[profile.dev]
+debug = 0
+incremental = false

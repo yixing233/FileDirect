@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FileDirect",
+  "version": "0.4.0",
+  "identifier": "app.filedirect.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "FileDirect",
+        "visible": false,
+        "label": "main",
+        "width": 1040,
+        "height": 710,
+        "minWidth": 760,
+        "minHeight": 530,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDJBREY5NkExNUFFMDEyQjIKUldTeUV1QmFvWmJmS2lBYTkxb2xqMENJYVBNcDlIQ0dEbTZ2VUxBTS9uL3RLcHVZMnBpeHg1REsK",
+      "endpoints": ["https://github.com/yixing233/FileDirect/releases/latest/download/latest.json"],
+      "windows": { "installMode": "passive" }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "windows": {
+      "nsis": {
+        "languages": ["SimpChinese"],
+        "installerHooks": "windows/installer-hooks.nsh"
+      }
+    },
+    "icon": ["icons/icon.ico", "icons/icon.png"]
+  }
+}
